@@ -1,10 +1,10 @@
-import { create, type StateCreator } from 'zustand'
-import { devtools } from 'zustand/middleware'
+import { create, type StateCreator } from 'zustand';
+import { devtools } from 'zustand/middleware';
 
 type StoreProps<T> = {
-  name: string
-  initializer: StateCreator<T>
-}
+  name: string;
+  initializer: StateCreator<T>;
+};
 
 export const buildStore = <T>(props: StoreProps<T>) =>
   create<T>()(
@@ -12,4 +12,4 @@ export const buildStore = <T>(props: StoreProps<T>) =>
       name: props.name,
       enabled: import.meta.env.DEV,
     }),
-  )
+  );
