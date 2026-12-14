@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import '@/app/styles/variables.css';
+@import '@/app/styles/pretendard-gov.css';
+
+@theme {
+  --font-sans: "Pretendard GOV", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size-adjust: from-font;
+  line-height: 1.5;
+  text-align: start;
+}

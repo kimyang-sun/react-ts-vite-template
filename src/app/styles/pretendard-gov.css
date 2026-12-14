@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "Pretendard GOV";
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/pretendard-gov/woff2/PretendardGOVVariable.woff2") format("woff2");
+}
