@@ -1,6 +1,6 @@
 @import "tailwindcss";
-@import '@/app/styles/variables.css';
 @import '@/app/styles/pretendard-gov.css';
+@import '@/app/styles/variables.css';
 @import '@/app/styles/custom.css';
 
 @theme {
