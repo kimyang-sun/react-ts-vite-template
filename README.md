@@ -197,4 +197,4 @@ Vite 규칙대로 클라이언트에 노출할 값은 `VITE_` 접두사를 붙�
 
 ESLint 대상은 `**/*.{ts,tsx}`입니다. `dist`는 제외됩니다. 테스트 파일에는 Vitest 전역이 린트 환경으로 열려 있습니다.
 
-포맷은 Prettier가 담당합니다. 세미콜론, 작은따옴표, 후행 쉼표(`all`)를 씁니다. ESLint의 포맷 규칙은 `eslint-config-prettier`가 끄므로, 스타일 충돌은 Prettier 쪽으로 맞춥니다. 저장 시 포맷은 `.vscode/settings.json`에 켜져 있고, 권장 확장은 `.vscode/extensions.json`에 있습니다.
+포맷은 Prettier가 담당합니다. 세미콜론, 작은따옴표, 후행 쉼표(`all`)를 쓰고, 한 줄은 100자까지 허용합니다. ESLint의 포맷 규칙은 `eslint-config-prettier`가 끄므로, 스타일 충돌은 Prettier 쪽으로 맞춥니다. 저장 시 포맷은 `.vscode/settings.json`에 켜져 있고, 권장 확장은 `.vscode/extensions.json`에 있습니다.
