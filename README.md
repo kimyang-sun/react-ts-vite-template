@@ -80,29 +80,29 @@ pnpm dev
 
 ```
 src/
-  main.tsx                 엔트리. App을 #root에 마운트
-  vitest.setup.ts          테스트 셋업 (jest-dom)
-  app/                     앱 조립
-    App.tsx                RouterProvider
-    AppLayout.tsx          공통 레이아웃. Outlet으로 페이지를 렌더
-    router/
-      path-config.ts       경로 상수 PATHS
-      Router.tsx           라우트 정의
-    styles/
-      global.css           Tailwind 진입, 폰트 테마, body 기본값
-      variables.css        디자인 토큰 (:root)
-      pretendard-gov.css   Pretendard GOV @font-face
-      custom.css           프로젝트 전용 스타일
-  pages/                   URL에 대응하는 페이지
-  widgets/                 페이지를 이루는 독립 블록
-  features/                사용자 행동 단위 기능
-  shared/
-    ui/                    버튼, 인풋 같은 공용 UI
-    lib/                   공용 함수, 스토어 헬퍼
-    assets/icons|images    공용 정적 자산
+├── main.tsx                    엔트리. App을 #root에 마운트
+├── vitest.setup.ts             테스트 셋업 (jest-dom)
+├── app/                        앱 조립
+│   ├── App.tsx                 RouterProvider
+│   ├── AppLayout.tsx           공통 레이아웃. Outlet으로 페이지를 렌더
+│   ├── router/
+│   │   ├── path-config.ts      경로 상수 PATHS
+│   │   └── Router.tsx          라우트 정의
+│   └── styles/
+│       ├── global.css          Tailwind 진입, 폰트 테마, body 기본값
+│       ├── variables.css       디자인 토큰 (:root)
+│       ├── pretendard-gov.css  Pretendard GOV @font-face
+│       └── custom.css          프로젝트 전용 스타일
+├── pages/                      URL에 대응하는 페이지
+├── widgets/                    페이지를 이루는 독립 블록
+├── features/                   사용자 행동 단위 기능
+└── shared/
+    ├── ui/                     버튼, 인풋 같은 공용 UI
+    ├── lib/                    공용 함수, 스토어 헬퍼
+    └── assets/icons|images     공용 정적 자산
 public/
-  favicon.svg
-  fonts/pretendard-gov/    폰트 파일과 SIL OFL 라이선스
+├── favicon.svg
+└── fonts/pretendard-gov/       폰트 파일과 SIL OFL 라이선스
 ```
 
 `widgets`, `features`, `shared/ui`는 자리만 잡혀 있습니다. 기능이 생기면 슬라이스 폴더를 만듭니다. 예: `src/features/auth`, `src/widgets/header`.
