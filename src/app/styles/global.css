@@ -1,10 +1,10 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @import '@/app/styles/pretendard-gov.css';
 @import '@/app/styles/variables.css';
 @import '@/app/styles/custom.css';
 
 @theme {
-  --font-sans: "Pretendard GOV", sans-serif;
+  --font-sans: 'Pretendard GOV', sans-serif;
 }
 
 body {
